@@ -46,7 +46,8 @@ nav a:hover{
 .hero-container{
     width:90%;
     max-width: 1200px;
-    margin :auto;
+    margin :0 auto;
+    gap: 4rem;
     min-height: 90vh;
     display: flex;
     justify-content: space-between;
