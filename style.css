@@ -104,6 +104,13 @@ section{
 .project-card:hover{
     transform: translateY(-10px);
 }
+.project-card a{
+    font-weight: 600;
+    transition: .3s;
+}
+.project-card a:hover{
+    color: #2563eb;
+}
 #skills ul{
     margin-bottom: 20px;
 }
@@ -113,9 +120,9 @@ section{
     box-shadow: 0 4px 10px rgba(0,0,0,.08);
 }
 .skills-container{
-    display: flex;
+    /* display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: center; */
     gap: 4rem;
 }
 footer{
